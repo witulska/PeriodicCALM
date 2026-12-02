@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+
+# Notebook and verification tools
+jupyterlab>=4.0
+ipykernel>=6.25
+nbclient>=0.10
+pytest>=8.0
+ruff>=0.8
